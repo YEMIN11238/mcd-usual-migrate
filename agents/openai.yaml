@@ -1,0 +1,4 @@
+interface:
+  display_name: "麦麦老样子迁移助手"
+  short_description: "保存固定餐单，核对跨店搭配和特制，用官方实时报价比较明确许可的改动"
+  default_prompt: "使用 $mcd-usual-migrate 保存我确认的固定餐单，再比较目标门店能否复现、需改什么和官方价格；不下单。"
