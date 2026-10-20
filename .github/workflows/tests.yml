@@ -22,3 +22,8 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Run recorded demo
         run: python scripts/demo.py
+      - name: Verify web data and comparison behavior
+        run: |
+          python scripts/build_web_data.py
+          git diff --exit-code -- web/data.json
+          node --test tests/web_model.test.mjs

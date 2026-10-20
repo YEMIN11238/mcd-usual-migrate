@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "mode": "recorded",
+  "generated_at": "2026-10-20T14:52:59+08:00",
+  "meal_name": "实测餐单：允许咖喱肉骨鸡换大薯条",
+  "budget_fen": 4500,
+  "reservation": null,
+  "stores": [
+    {
+      "store_code": "1450104",
+      "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+      "issues": [],
+      "candidate_count": 2,
+      "quoted_count": 2,
+      "search_truncated": false
+    },
+    {
+      "store_code": "1450056",
+      "store_name": "麦当劳上海食品一店餐厅",
+      "issues": [],
+      "candidate_count": 1,
+      "quoted_count": 1,
+      "search_truncated": false
+    }
+  ],
+  "plans": [
+    {
+      "item": {
+        "productCode": "9900005462",
+        "quantity": 1,
+        "roundList": [
+          {
+            "round": "1",
+            "comboItemList": [
+              {
+                "code": "1406",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "102201",
+                      "key": "0-0",
+                      "quantity": 1
+                    },
+                    {
+                      "code": "120512",
+                      "key": "0-1",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "round": "2",
+            "comboItemList": [
+              {
+                "code": "521881",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "round": "3",
+            "comboItemList": [
+              {
+                "code": "3071",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "200002",
+                      "key": "0-0",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "components": [
+        {
+          "slot": "主食",
+          "requested": "板烧鸡腿堡",
+          "actual": "板烧鸡腿堡",
+          "applied_modifications": [
+            "移除烤味酱"
+          ]
+        },
+        {
+          "slot": "小食",
+          "requested": "马来咖喱风味薄皮肉骨鸡3块",
+          "actual": "马来咖喱风味薄皮肉骨鸡3块",
+          "applied_modifications": []
+        },
+        {
+          "slot": "饮料",
+          "requested": "无糖可口可乐中杯",
+          "actual": "无糖可口可乐中杯",
+          "applied_modifications": [
+            "选择去冰"
+          ]
+        }
+      ],
+      "changes": [],
+      "product_name": "板烧鸡腿堡三件套",
+      "store_code": "1450104",
+      "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+      "price_fen": 3700,
+      "within_budget": true,
+      "quoted_at": "2026-10-20 14:53:02",
+      "trace_id": "cc07240747890df37dc819764ea50e07",
+      "quote_request": {
+        "storeCode": "1450104",
+        "beType": 1,
+        "orderType": 1,
+        "needTableware": false,
+        "items": [
+          {
+            "productCode": "9900005462",
+            "quantity": 1,
+            "roundList": [
+              {
+                "round": "1",
+                "comboItemList": [
+                  {
+                    "code": "1406",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "102201",
+                          "key": "0-0",
+                          "quantity": 1
+                        },
+                        {
+                          "code": "120512",
+                          "key": "0-1",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "round": "2",
+                "comboItemList": [
+                  {
+                    "code": "521881",
+                    "quantity": 1
+                  }
+                ]
+              },
+              {
+                "round": "3",
+                "comboItemList": [
+                  {
+                    "code": "3071",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "200002",
+                          "key": "0-0",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "proof": "套餐及总金额已核价；特制参数已提交，响应未逐项回显，未验证履约",
+      "rank": 1
+    },
+    {
+      "item": {
+        "productCode": "9900005462",
+        "quantity": 1,
+        "roundList": [
+          {
+            "round": "1",
+            "comboItemList": [
+              {
+                "code": "1406",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "102201",
+                      "key": "0-0",
+                      "quantity": 1
+                    },
+                    {
+                      "code": "120512",
+                      "key": "0-1",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "round": "2",
+            "comboItemList": [
+              {
+                "code": "4820",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "round": "3",
+            "comboItemList": [
+              {
+                "code": "3071",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "200002",
+                      "key": "0-0",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "components": [
+        {
+          "slot": "主食",
+          "requested": "板烧鸡腿堡",
+          "actual": "板烧鸡腿堡",
+          "applied_modifications": [
+            "移除烤味酱"
+          ]
+        },
+        {
+          "slot": "小食",
+          "requested": "马来咖喱风味薄皮肉骨鸡3块",
+          "actual": "大薯条",
+          "applied_modifications": []
+        },
+        {
+          "slot": "饮料",
+          "requested": "无糖可口可乐中杯",
+          "actual": "无糖可口可乐中杯",
+          "applied_modifications": [
+            "选择去冰"
+          ]
+        }
+      ],
+      "changes": [
+        "小食：马来咖喱风味薄皮肉骨鸡3块 → 大薯条"
+      ],
+      "product_name": "板烧鸡腿堡三件套",
+      "store_code": "1450056",
+      "store_name": "麦当劳上海食品一店餐厅",
+      "price_fen": 3600,
+      "within_budget": true,
+      "quoted_at": "2026-10-20 14:53:09",
+      "trace_id": "30d566461319d6d3de24305f396a3eeb",
+      "quote_request": {
+        "storeCode": "1450056",
+        "beType": 1,
+        "orderType": 1,
+        "needTableware": false,
+        "items": [
+          {
+            "productCode": "9900005462",
+            "quantity": 1,
+            "roundList": [
+              {
+                "round": "1",
+                "comboItemList": [
+                  {
+                    "code": "1406",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "102201",
+                          "key": "0-0",
+                          "quantity": 1
+                        },
+                        {
+                          "code": "120512",
+                          "key": "0-1",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "round": "2",
+                "comboItemList": [
+                  {
+                    "code": "4820",
+                    "quantity": 1
+                  }
+                ]
+              },
+              {
+                "round": "3",
+                "comboItemList": [
+                  {
+                    "code": "3071",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "200002",
+                          "key": "0-0",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "proof": "套餐及总金额已核价；特制参数已提交，响应未逐项回显，未验证履约",
+      "rank": 2
+    },
+    {
+      "item": {
+        "productCode": "9900005462",
+        "quantity": 1,
+        "roundList": [
+          {
+            "round": "1",
+            "comboItemList": [
+              {
+                "code": "1406",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "102201",
+                      "key": "0-0",
+                      "quantity": 1
+                    },
+                    {
+                      "code": "120512",
+                      "key": "0-1",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "round": "2",
+            "comboItemList": [
+              {
+                "code": "4820",
+                "quantity": 1
+              }
+            ]
+          },
+          {
+            "round": "3",
+            "comboItemList": [
+              {
+                "code": "3071",
+                "quantity": 1,
+                "modification": {
+                  "values": [
+                    {
+                      "code": "200002",
+                      "key": "0-0",
+                      "quantity": 1
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "components": [
+        {
+          "slot": "主食",
+          "requested": "板烧鸡腿堡",
+          "actual": "板烧鸡腿堡",
+          "applied_modifications": [
+            "移除烤味酱"
+          ]
+        },
+        {
+          "slot": "小食",
+          "requested": "马来咖喱风味薄皮肉骨鸡3块",
+          "actual": "大薯条",
+          "applied_modifications": []
+        },
+        {
+          "slot": "饮料",
+          "requested": "无糖可口可乐中杯",
+          "actual": "无糖可口可乐中杯",
+          "applied_modifications": [
+            "选择去冰"
+          ]
+        }
+      ],
+      "changes": [
+        "小食：马来咖喱风味薄皮肉骨鸡3块 → 大薯条"
+      ],
+      "product_name": "板烧鸡腿堡三件套",
+      "store_code": "1450104",
+      "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+      "price_fen": 3700,
+      "within_budget": true,
+      "quoted_at": "2026-10-20 14:53:03",
+      "trace_id": "19e5470eacf8793e26421a71baa7476e",
+      "quote_request": {
+        "storeCode": "1450104",
+        "beType": 1,
+        "orderType": 1,
+        "needTableware": false,
+        "items": [
+          {
+            "productCode": "9900005462",
+            "quantity": 1,
+            "roundList": [
+              {
+                "round": "1",
+                "comboItemList": [
+                  {
+                    "code": "1406",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "102201",
+                          "key": "0-0",
+                          "quantity": 1
+                        },
+                        {
+                          "code": "120512",
+                          "key": "0-1",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "round": "2",
+                "comboItemList": [
+                  {
+                    "code": "4820",
+                    "quantity": 1
+                  }
+                ]
+              },
+              {
+                "round": "3",
+                "comboItemList": [
+                  {
+                    "code": "3071",
+                    "quantity": 1,
+                    "modification": {
+                      "values": [
+                        {
+                          "code": "200002",
+                          "key": "0-0",
+                          "quantity": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "proof": "套餐及总金额已核价；特制参数已提交，响应未逐项回显，未验证履约",
+      "rank": 3
+    }
+  ],
+  "quote_attempts": 3,
+  "limitations": [
+    "只比较明确允许的套餐名称及替代项；不宣称全店或全局最优",
+    "核价成功不证明全部特制被回显或实际履约；本工具不创建订单",
+    "未在当前菜单找到不等于永久停售，也无法判定缺货原因",
+    "不含优惠券、随单购卡、拆单或外送；报价仅对应本轮门店和时间"
+  ],
+  "valid_plan_count": 3,
+  "captured_at": "2026-10-20T14:53:09+08:00"
+}

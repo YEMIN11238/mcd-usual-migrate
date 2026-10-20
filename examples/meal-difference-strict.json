@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "name": "实测餐单：板烧去酱＋咖喱肉骨鸡",
+  "product_names": [
+    "板烧鸡腿堡三件套"
+  ],
+  "budget_yuan": "45.00",
+  "components": [
+    {
+      "slot": "主食",
+      "name": "板烧鸡腿堡",
+      "required": true,
+      "modifications": [
+        {
+          "action": "remove",
+          "target": "烤味酱",
+          "required": true
+        }
+      ]
+    },
+    {
+      "slot": "小食",
+      "name": "马来咖喱风味薄皮肉骨鸡3块",
+      "required": true
+    },
+    {
+      "slot": "饮料",
+      "name": "无糖可口可乐中杯",
+      "required": true,
+      "modifications": [
+        {
+          "action": "set",
+          "target": "去冰",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

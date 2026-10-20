@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "mode": "recorded",
+  "repo": "https://github.com/YEMIN11238/mcd-usual-migrate",
+  "cases": [
+    {
+      "id": "difference",
+      "title": "一道小食，两家店的选择不同",
+      "tab": "真实换店差异",
+      "date": "2026-10-20",
+      "intro": "同一份板烧三件套，咖喱风味肉骨鸡在两家店的套餐选项不同。先坚持原样，再试试明确允许的调整。",
+      "budget_yuan": 45,
+      "components": [
+        {
+          "slot": "主食",
+          "name": "板烧鸡腿堡",
+          "note": "去烤味酱 · 必须保留",
+          "icon": "burger"
+        },
+        {
+          "slot": "小食",
+          "name": "咖喱风味肉骨鸡3块",
+          "note": "默认必须保留",
+          "icon": "side"
+        },
+        {
+          "slot": "饮料",
+          "name": "中杯无糖可乐",
+          "note": "去冰 · 必须保留",
+          "icon": "drink"
+        }
+      ],
+      "toggle_label": "允许小食换成大薯条",
+      "toggle_detail": "只在这个技术示例中许可调整小食。主食去酱、无糖可乐去冰始终保留。",
+      "blocked_detail": "本次查询的板烧三件套可选项中未找到咖喱风味肉骨鸡，停止该候选，未提交核价。",
+      "source": "docs/case-difference-20261020.md",
+      "reports": {
+        "strict": {
+          "stores": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "issues": [],
+              "search_truncated": false
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "issues": [
+                "小食：餐品或必须保留的特制未找到可用匹配；未自动放宽"
+              ],
+              "search_truncated": false
+            }
+          ],
+          "plans": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3700,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "马来咖喱风味薄皮肉骨鸡3块",
+                  "actual": "马来咖喱风味薄皮肉骨鸡3块",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-20 14:52:56",
+              "trace_id": "826ceb6b72e0d7af0302544927f93ee5",
+              "product_name": "板烧鸡腿堡三件套"
+            }
+          ]
+        },
+        "flexible": {
+          "stores": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "issues": [],
+              "search_truncated": false
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "issues": [],
+              "search_truncated": false
+            }
+          ],
+          "plans": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3700,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "马来咖喱风味薄皮肉骨鸡3块",
+                  "actual": "马来咖喱风味薄皮肉骨鸡3块",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-20 14:53:02",
+              "trace_id": "cc07240747890df37dc819764ea50e07",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "price_fen": 3600,
+              "changes": [
+                "小食：马来咖喱风味薄皮肉骨鸡3块 → 大薯条"
+              ],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "马来咖喱风味薄皮肉骨鸡3块",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-20 14:53:09",
+              "trace_id": "30d566461319d6d3de24305f396a3eeb",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3700,
+              "changes": [
+                "小食：马来咖喱风味薄皮肉骨鸡3块 → 大薯条"
+              ],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "马来咖喱风味薄皮肉骨鸡3块",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-20 14:53:03",
+              "trace_id": "19e5470eacf8793e26421a71baa7476e",
+              "product_name": "板烧鸡腿堡三件套"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "original",
+      "title": "保留老样子，或调整一点点",
+      "tab": "原样与价格取舍",
+      "date": "2026-10-18",
+      "intro": "两家店都能构造原餐单。比较保留大薯条，或明确允许换成中薯条后的历史报价。",
+      "budget_yuan": 38,
+      "components": [
+        {
+          "slot": "主食",
+          "name": "板烧鸡腿堡",
+          "note": "去烤味酱 · 必须保留",
+          "icon": "burger"
+        },
+        {
+          "slot": "小食",
+          "name": "大薯条",
+          "note": "默认必须保留",
+          "icon": "side"
+        },
+        {
+          "slot": "饮料",
+          "name": "中杯无糖可乐",
+          "note": "去冰 · 必须保留",
+          "icon": "drink"
+        }
+      ],
+      "toggle_label": "允许大薯条换成中薯条",
+      "toggle_detail": "许可替代后仍优先保留原样；金额上限较低时，才显示符合上限的调整方案。",
+      "blocked_detail": "该记录中没有满足所选要求的方案。",
+      "source": "examples/comparison-20261018.md",
+      "reports": {
+        "strict": {
+          "stores": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "issues": [],
+              "search_truncated": false
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "issues": [],
+              "search_truncated": false
+            }
+          ],
+          "plans": [
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "price_fen": 3600,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:42",
+              "trace_id": "18e9702231b49dd4c65d1d3439af7674",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3700,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:41",
+              "trace_id": "c248005bdfc83f5e18a1e9ffe0fb7543",
+              "product_name": "板烧鸡腿堡三件套"
+            }
+          ]
+        },
+        "flexible": {
+          "stores": [
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "issues": [],
+              "search_truncated": false
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "issues": [],
+              "search_truncated": false
+            }
+          ],
+          "plans": [
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "price_fen": 3600,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:42",
+              "trace_id": "18e9702231b49dd4c65d1d3439af7674",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3700,
+              "changes": [],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "大薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:41",
+              "trace_id": "c248005bdfc83f5e18a1e9ffe0fb7543",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450056",
+              "store_name": "麦当劳上海食品一店餐厅",
+              "price_fen": 3450,
+              "changes": [
+                "小食：大薯条 → 中薯条"
+              ],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "中薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:43",
+              "trace_id": "90e1be00818ff6889fad2a71a272c7fb",
+              "product_name": "板烧鸡腿堡三件套"
+            },
+            {
+              "store_code": "1450104",
+              "store_name": "麦当劳上海黄浦悦荟广场餐厅",
+              "price_fen": 3450,
+              "changes": [
+                "小食：大薯条 → 中薯条"
+              ],
+              "components": [
+                {
+                  "slot": "主食",
+                  "requested": "板烧鸡腿堡",
+                  "actual": "板烧鸡腿堡",
+                  "applied_modifications": [
+                    "移除烤味酱"
+                  ]
+                },
+                {
+                  "slot": "小食",
+                  "requested": "大薯条",
+                  "actual": "中薯条",
+                  "applied_modifications": []
+                },
+                {
+                  "slot": "饮料",
+                  "requested": "无糖可口可乐中杯",
+                  "actual": "无糖可口可乐中杯",
+                  "applied_modifications": [
+                    "选择去冰"
+                  ]
+                }
+              ],
+              "quoted_at": "2026-10-18 17:50:41",
+              "trace_id": "99f87958f6eb72d573a6744a27a5fc96",
+              "product_name": "板烧鸡腿堡三件套"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

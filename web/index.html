@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="手机打开即可体验：一份固定餐单，两家麦当劳，看看哪些要求能保留、哪些调整需要你同意。真实接口历史回放，免 Token，不下单。">
+  <meta property="og:title" content="老样子，换家店。｜麦麦老样子迁移助手">
+  <meta property="og:description" content="先坚持原样，再允许调整。两家门店的真实选项差异与官方历史报价，点开就能比较。">
+  <title>老样子，换家店。｜麦麦老样子迁移助手</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="./" aria-label="麦麦老样子迁移助手首页"><span class="brand-mark" aria-hidden="true">↔</span><span>麦麦老样子<span class="brand-sub">USUAL / MIGRATE</span></span></a>
+    <a class="repo-link" href="https://github.com/YEMIN11238/mcd-usual-migrate" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span> 源码与 Star <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span>真实接口记录 · 手机直接体验</div>
+      <h1>老样子，<span>换家店。</span></h1>
+      <p class="lead">你决定哪些能改，<br class="mobile-break">我们把差异和价格摊开。</p>
+      <div class="truth-note"><span class="history-icon" aria-hidden="true">↶</span><div><strong>这是历史实测回放，非实时查价。</strong><span>无需登录、无需 Token，不连接你的账号，也不下单。</span></div></div>
+    </section>
+
+    <section class="demo" aria-label="交互比较演示">
+      <div class="section-heading"><span class="section-index">01</span><h2>选一个真实场景</h2><span class="section-aside">从一份固定餐单开始</span></div>
+      <div id="case-tabs" class="case-tabs" role="group" aria-label="实测场景"></div>
+      <div class="case-caption"><span id="case-date" class="date-tag"></span><p id="case-intro"></p></div>
+
+      <div class="workspace">
+        <section class="recipe-panel" aria-labelledby="recipe-heading">
+          <div class="panel-label"><span class="section-index">02</span><h2 id="recipe-heading">我的老样子</h2><span class="sample-badge">技术示例</span></div>
+          <div id="recipe" class="recipe-list"></div>
+          <label class="allow-control" for="allow-change"><span class="switch"><input id="allow-change" type="checkbox"><span class="switch-track"></span></span><span><strong id="allow-label"></strong><small id="allow-detail"></small></span></label>
+          <div class="budget-box"><div class="budget-label"><label for="budget">比较金额上限</label><output id="budget-value" for="budget"></output></div><input id="budget" type="range" min="20" max="60" step="0.5" value="45"><div class="range-labels"><span>¥20</span><span>¥60</span></div><p>只筛选已录制的报价，不重新计算价格。</p></div>
+          <button id="reset" class="text-button" type="button">↶ 恢复这个场景的默认设置</button>
+        </section>
+
+        <section class="results-panel" aria-labelledby="results-heading">
+          <div class="panel-label"><span class="section-index">03</span><h2 id="results-heading">换店后，会怎样？</h2></div>
+          <div id="result-summary" class="result-summary" role="status" aria-live="polite" aria-atomic="true"></div>
+          <div id="stores" class="store-list"></div>
+          <p class="sort-note">比较顺序：金额上限内 → 改动更少 → 价格更低。仅比较这次录制的有限候选。</p>
+        </section>
+      </div>
+
+      <div class="share-row"><div><strong>把这份比较发给你的饭搭子</strong><span>链接会保留场景、替代许可和金额上限。</span></div><div class="share-actions"><button id="copy-summary" type="button" class="button button-secondary">复制比较摘要</button><button id="share" type="button" class="button button-primary">分享这个演示 <span aria-hidden="true">↗</span></button></div><p id="share-status" role="status" aria-live="polite"></p></div>
+    </section>
+
+    <section class="explanation" aria-labelledby="explain-heading"><div><span class="eyebrow">为什么要多问一句</span><h2 id="explain-heading">有些习惯，<br>不能默认替你改。</h2><p>套餐选项会随门店、时段变化。先看清原要求能否构造，再由你决定要不要接受调整。</p></div><ol><li><span>01</span><div><h3>原要求，先保留</h3><p>去酱、无糖、去冰等明确要求，会按目标门店的选项重新构建参数。</p></div></li><li><span>02</span><div><h3>不满足，就停下</h3><p>必须项找不到可用匹配，该候选就停止。不会悄悄用默认项凑出一个价格。</p></div></li><li><span>03</span><div><h3>你允许，才调整</h3><p>打开替代许可，再比较改了什么、报价多少；不把不同餐品说成同一种口味。</p></div></li></ol></section>
+    <section class="next-step"><div><span class="eyebrow">想用自己的老样子？</span><h2>把 Skill 带回去，<br class="mobile-break">查询今天的真实菜单。</h2><p>网页仅用于公开回放。自己的餐单与 Token 留在本地，实时查询通过配套 Python 脚本完成。</p></div><a class="button button-dark" href="https://github.com/YEMIN11238/mcd-usual-migrate#作为-skill-使用" target="_blank" rel="noopener noreferrer">查看安装与使用说明 ↗</a></section>
+    <footer><p>独立开发的麦当劳程序员创意开发大赛参赛作品，非麦当劳官方产品。</p><p>套餐及总金额已核价；特制参数已提交，响应未逐项回显全部特制，未验证实际出餐。不推断未找到选项的原因，不保证当前供应、未来价格或过敏安全。</p><div><a id="case-source" target="_blank" rel="noopener noreferrer">查看本场景实测记录 ↗</a><a href="https://github.com/YEMIN11238/mcd-usual-migrate/issues" target="_blank" rel="noopener noreferrer">反馈问题 ↗</a><span>MADE FOR YOUR USUAL.</span></div></footer>
+  </main>
+  <noscript><p class="wrap">演示需要 JavaScript。你也可以在 GitHub 阅读完整的历史实测报告。</p></noscript>
+</body>
+</html>
